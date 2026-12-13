@@ -527,7 +527,7 @@ class Helpers
      *
      * @return string The formatted location string.
      */
-    public function formatLocation(array $meeting, array $selectedParts = null): string
+    public function formatLocation(array $meeting, ?array $selectedParts = null): string
     {
         $location_defaults = [
             'location_text',

@@ -1,12 +1,13 @@
 === Upcoming Meetings BMLT ===
 
 Contributors: pjaudiomv, bmltenabled
+Donate link: https://bmltproject.org/donate/
 Plugin URI: https://wordpress.org/plugins/upcoming-meetings-bmlt/
 Tags: bmlt, basic meeting list toolbox, Upcoming Meetings, Upcoming Meetings BMLT, narcotics anonymous, na
 Requires at least: 4.0
 Requires PHP: 8.0
-Tested up to: 7.1
-Stable tag: 1.7.1
+Tested up to: 7.2
+Stable tag: 1.7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,6 +122,10 @@ This section describes how to install the plugin and get it working.
 4. screenshot-4.png
 
 == Changelog ==
+
+= 1.7.2 =
+
+* Updated WordPress compatability.
 
 = 1.7.1 =
 * Fixed a fatal error when using the meetings attribute without a service body configured.
